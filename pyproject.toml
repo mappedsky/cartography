@@ -169,6 +169,11 @@ cartography-rules = "cartography.rules.cli:main"
 "cartography.data.jobs.scoped_analysis" = ["*.json"]
 "cartography.data.jobs.cleanup" = ["*.json"]
 
+[tool.uv]
+constraint-dependencies = [
+  "filelock==4.3.0",
+]
+
 [project.urls]
 Homepage = "https://docs.cartography.dev"
 Documentation = "https://docs.cartography.dev"
